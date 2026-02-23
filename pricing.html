@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing - Clause Contract Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { primary: "#0f3d35", accent: "#9FE870" } } } }
+    </script>
+</head>
+<body class="bg-[#f4f6f5] text-gray-800">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 font-semibold text-primary text-lg">
+                <div class="w-6 h-6 bg-primary rounded-md"></div> Clause
+            </a>
+            <nav class="hidden md:flex gap-8 text-sm">
+                <a href="index.html" class="hover:text-primary">Solutions</a>
+                <a href="customers.html" class="hover:text-primary">Customers</a>
+                <a href="pricing.html" class="text-primary font-bold">Pricing</a>
+            </nav>
+            <button class="px-4 py-2 text-sm bg-primary text-white rounded-lg">Start Now</button>
+        </div>
+    </header>
+
+    <section class="py-20 text-center">
+        <div class="max-w-4xl mx-auto px-6" data-aos="fade-down">
+            <h1 class="text-5xl font-bold text-primary">Simple, transparent pricing</h1>
+            <p class="mt-6 text-gray-500 text-lg">Choose the plan that's right for accelerating your legal team's workflow.</p>
+            
+            <div class="mt-12 inline-flex bg-gray-200 p-1 rounded-full text-sm">
+                <button class="bg-white px-6 py-2 rounded-full font-semibold shadow-sm">Monthly</button>
+                <button class="px-6 py-2 rounded-full text-gray-500">Yearly (Save 20%)</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-28 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+            
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="text-xl font-bold">Starter</h3>
+                <p class="text-gray-500 text-sm mt-2">For small teams just getting started.</p>
+                <div class="mt-8 mb-8">
+                    <span class="text-5xl font-bold text-primary">$0</span>
+                    <span class="text-gray-400">/mo</span>
+                </div>
+                <ul class="space-y-4 text-sm mb-10">
+                    <li class="flex gap-3">✅ 5 Contracts per month</li>
+                    <li class="flex gap-3">✅ Basic E-Signature</li>
+                    <li class="flex gap-3">✅ Smart Notifications</li>
+                </ul>
+                <button class="w-full py-4 rounded-xl border border-gray-200 font-semibold hover:bg-gray-50 transition">Get Started</button>
+            </div>
+
+            <div class="bg-primary p-10 rounded-3xl shadow-xl text-white relative scale-105" data-aos="fade-up">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-primary text-xs font-bold px-4 py-1 rounded-full uppercase">Most Popular</div>
+                <h3 class="text-xl font-bold">Professional</h3>
+                <p class="text-white/60 text-sm mt-2">Full power for professional legal teams.</p>
+                <div class="mt-8 mb-8">
+                    <span class="text-5xl font-bold text-accent">$49</span>
+                    <span class="text-white/40">/mo</span>
+                </div>
+                <ul class="space-y-4 text-sm mb-10 text-white/80">
+                    <li class="flex gap-3">✅ Unlimited Contracts</li>
+                    <li class="flex gap-3">✅ AI Data Insights</li>
+                    <li class="flex gap-3">✅ Slack & Zapier Integrations</li>
+                    <li class="flex gap-3">✅ Custom Branding</li>
+                </ul>
+                <button class="w-full py-4 rounded-xl bg-accent text-primary font-bold hover:opacity-90 transition">Start Free Trial</button>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="text-xl font-bold">Enterprise</h3>
+                <p class="text-gray-500 text-sm mt-2">Advanced security & control.</p>
+                <div class="mt-8 mb-8">
+                    <span class="text-5xl font-bold text-primary">Custom</span>
+                </div>
+                <ul class="space-y-4 text-sm mb-10 text-gray-500">
+                    <li class="flex gap-3">✅ SSO & Advanced Security</li>
+                    <li class="flex gap-3">✅ API Access</li>
+                    <li class="flex gap-3">✅ Dedicated Account Manager</li>
+                </ul>
+                <button class="w-full py-4 rounded-xl border border-primary text-primary font-semibold hover:bg-primary hover:text-white transition">Contact Sales</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-white py-20 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1" data-aos="fade-right">
+                <!-- Rocket Launch animation – symbolizing "start now" with energy -->
+                <lottie-player 
+                    src="https://assets4.lottiefiles.com/packages/lf20_1pxqjqps.json" 
+                    background="transparent" 
+                    speed="1" 
+                    style="width: 300px; height: 300px;" 
+                    loop 
+                    autoplay>
+                </lottie-player>
+            </div>
+            <div class="flex-1" data-aos="fade-left">
+                <h2 class="text-3xl font-bold text-primary">Still unsure? Start for free.</h2>
+                <p class="mt-4 text-gray-500">Try our professional features for 14 days at no cost. No credit card required.</p>
+                <button class="mt-8 px-8 py-4 bg-primary text-white rounded-xl font-semibold">Chat with Our Support</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000 });</script>
+</body>
+</html>
